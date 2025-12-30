@@ -1,0 +1,149 @@
+{
+  "cookies": [
+    {
+      "name": "client_id",
+      "value": "2ee185ade9a241debf3468a57220806d",
+      "domain": ".skool.com",
+      "path": "/",
+      "expires": 1798606754,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1767070755680.587639291397998317",
+      "domain": ".skool.com",
+      "path": "/",
+      "expires": 1774846774,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "m",
+      "value": "441f0cd1-8981-4137-af8a-fb5a000e5e5641b382",
+      "domain": "m.stripe.com",
+      "path": "/",
+      "expires": 1801630779.204931,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__stripe_mid",
+      "value": "ebfe758c-c79d-4b1a-99b7-fc38b170067afe5e1c",
+      "domain": ".www.skool.com",
+      "path": "/",
+      "expires": 1798606774,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "__stripe_sid",
+      "value": "717f20b2-96dc-4803-bb3a-5f3d0e3b5daf1dafa8",
+      "domain": ".www.skool.com",
+      "path": "/",
+      "expires": 1767072574,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "auth_token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTg2MDY3NzIsImlhdCI6MTc2NzA3MDc3MiwidXNlcl9pZCI6IjU3ZDNkMWI3YjEwMDRhMGU5YmI3NGM5MGVkNGU1NThjIn0.yNC0qm0wNDrZ5Jne-iZOD9tOMh8LqGvcgy39AOyjPxE",
+      "domain": ".skool.com",
+      "path": "/",
+      "expires": 1798606772.583101,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "aws-waf-token",
+      "value": "bf878b87-f071-4415-888e-ac2e0de3baad:MAoAhCkiDA4HAAAA:AK9YvMruTZ/TzPzzHnL08SrpWw4SRqPb3y0TRcfZuLheX1JQ04u+/qXAnEqcWnh6Lq7XU103hOIVsZsvW3ssQdnU2LQurRk7AwWzp4Xez2tCKniqTQU7K6hQ8B+3N4HlJfnC7PuMakb0FZzoVFcaUr3WmswaVBwcUCNZnl3Gzka+ngnBT4l6yT1HoPYk8qB1/mS1wHzx56YNHPTdu3/mg2bsBU+w+udCR0wZSdxkmHkVVm5vLAXPOIUF4dOfaRMbIo5Yyg==",
+      "domain": ".www.skool.com",
+      "path": "/",
+      "expires": 1767416375,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBTG",
+      "value": "pfzK7KMwBa3ofkvfwzU+LP+K0X5E6VEvXFf/7MOAeXHrg2mQt7W5wIoNum8dqp6vlmAB54Hok0rEgywsyOw0XxuD4dwEQhyrGeH99/fieK/JEjdwUWrJpR8iBEd27j+nqvK3OZoZRsCvZ6q7VQi+//43nKwBburPlDx9UvengzfHx1ybc6g=",
+      "domain": "www.skool.com",
+      "path": "/",
+      "expires": 1767675580.171833,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBTGCORS",
+      "value": "pfzK7KMwBa3ofkvfwzU+LP+K0X5E6VEvXFf/7MOAeXHrg2mQt7W5wIoNum8dqp6vlmAB54Hok0rEgywsyOw0XxuD4dwEQhyrGeH99/fieK/JEjdwUWrJpR8iBEd27j+nqvK3OZoZRsCvZ6q7VQi+//43nKwBburPlDx9UvengzfHx1ybc6g=",
+      "domain": "www.skool.com",
+      "path": "/",
+      "expires": 1767675580.171932,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AWSALB",
+      "value": "SskNjgYY5SmgUBbnOPBf5h1El1+tuC+2P8efntLAK2NpFjIzXoaxpD038XwGfBgc7mj69EAuq+n9qGvdhW9bdrbVFN44eGPV574deNnC1CaAsYvVpoqvPasoPQxv",
+      "domain": "www.skool.com",
+      "path": "/",
+      "expires": 1767675580.17197,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBCORS",
+      "value": "SskNjgYY5SmgUBbnOPBf5h1El1+tuC+2P8efntLAK2NpFjIzXoaxpD038XwGfBgc7mj69EAuq+n9qGvdhW9bdrbVFN44eGPV574deNnC1CaAsYvVpoqvPasoPQxv",
+      "domain": "www.skool.com",
+      "path": "/",
+      "expires": 1767675580.172005,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.skool.com",
+      "localStorage": [
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1767070755675"
+        },
+        {
+          "name": "topicsLastReferenceTime",
+          "value": "1767070774199"
+        },
+        {
+          "name": "awswaf_token_refresh_timestamp",
+          "value": "1767070754510"
+        },
+        {
+          "name": "last-group",
+          "value": "{\"value\":\"savi-coach\"}"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "awswaf_session_storage",
+          "value": "bf878b87-f071-4415-888e-ac2e0de3baad:MAoAhCkiDA8HAAAA:ZPTkWcmpPRzkb/Y9q5k1Z/A90UMGx+9H7YuhD/6d1TPgo9sQb2GSlZISJf/inNmcKBzZBF27etGM2Df1W+deC94c87+3pocMZeBnQvIPOS3f594cvPf8Zr77YBmHWZrSzfvoDl1AxVrnD0x/0B+KBZwQXoJByPa/CUIkDRsvnqtHWzDNQwEC9cp6CgVowEHaBTwRgs8GU0cU8WNF7HcWRhi3z13JpS5xT5uOnQwlHe5pcRP1N9oUiOdjuijtthZxCaah/3D6uIoOQA5s8jmxXE7N58zxZCD1wxbDvPtBOwKHPUA+VPB8u5Z0qabPtuJd7yFj2IBolyrwM1y7wwC++WbPXkdu2dpfM1Bfs1IuMug99I19v19xRm6WBm/vsLanAbWlpb4ZS2OfsdX9K/P8eTBzPv43FPNBDB66+qg8pUOWN1ZSKuGVLzXfSlojRZJ5jWeoKPtP8Qrs/bKlZ0JEF8+vC/lGouNd/r+9BZf3PPe5qlvRKyg47KjQkx8yLeH1JA=="
+        },
+        {
+          "name": "se",
+          "value": "{\"value\":\"dds1024@gmail.com\"}"
+        }
+      ]
+    }
+  ]
+}
